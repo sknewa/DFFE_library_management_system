@@ -1,0 +1,480 @@
+export const users = [
+  {
+    id: 'admin-1',
+    username: 'dffe_admin1',
+    password: 'DFFE_Admin_2025!',
+    fullName: 'DFFE System Admin 1',
+    role: 'admin',
+    email: 'admin1@dffe.gov.za',
+    department: 'Directorate: Information Management'
+  },
+  {
+    id: 'admin-2',
+    username: 'dffe_admin2',
+    password: 'DFFE_Admin_2026!',
+    fullName: 'DFFE System Admin 2',
+    role: 'admin',
+    email: 'admin2@dffe.gov.za',
+    department: 'Directorate: Library Services'
+  },
+  {
+    id: 'staff-1',
+    username: 'library_staff1',
+    password: 'Staff@DFFE123',
+    fullName: 'Naledi Nkosi',
+    role: 'staff',
+    email: 'nkosi.n@dffe.gov.za',
+    department: 'Cataloguing Unit'
+  },
+  {
+    id: 'patron-1',
+    username: 'patron_lee',
+    password: 'Patron@DFFE321',
+    fullName: 'A. Lee',
+    role: 'patron',
+    email: 'alex.lee@up.ac.za',
+    department: 'University of Pretoria'
+  },
+  {
+    id: 'patron-2',
+    username: 'patron_molefe',
+    password: 'Patron@DFFE654',
+    fullName: 'K. Molefe',
+    role: 'patron',
+    email: 'kgomotso.molefe@sanbi.org.za',
+    department: 'SANBI'
+  },
+  {
+    id: 'patron-3',
+    username: 'patron_ndlovu',
+    password: 'Patron@DFFE987',
+    fullName: 'S. Ndlovu',
+    role: 'patron',
+    email: 'sanelisiwe.ndlovu@arc.agric.za',
+    department: 'ARC'
+  }
+];
+
+export const catalogSeed = [
+  {
+    id: 'bib-1001',
+    title: 'Wetland Ecosystem Management Strategy',
+    type: 'Book',
+    category: 'Book',
+    author: 'Mokoena, A.',
+    publisher: 'DFFE',
+    isbn: '978-1-23456-789-0',
+    callNumber: '333.7 MOK',
+    dewey: '333.7',
+    subject: 'Environmental management',
+    accessionNumber: 'DFFE-2025-001',
+    acquiredDate: '2025-01-15',
+    location: 'Main Stacks / A-03',
+    barcode: 'DFFE1001',
+    status: 'available',
+    notes: 'Priority collection for wetland conservation policy.'
+  },
+  {
+    id: 'bib-1002',
+    title: 'Ocean Governance and Marine Protection',
+    type: 'Book',
+    category: 'Book',
+    author: 'Smith, J. & Naidoo, K.',
+    publisher: 'SANBI Press',
+    isbn: '978-1-76543-210-9',
+    callNumber: '639.2 SMI',
+    dewey: '639.2',
+    subject: 'Marine governance',
+    accessionNumber: 'DFFE-2025-002',
+    acquiredDate: '2025-02-12',
+    location: 'Main Stacks / B-07',
+    barcode: 'DFFE1002',
+    status: 'on_loan',
+    notes: 'Popular marine policy resource.'
+  },
+  {
+    id: 'bib-1003',
+    title: 'Forestry Research Bulletin 2024',
+    type: 'Journal Report',
+    category: 'Journal Report',
+    author: 'DFFE Forestry Research Unit',
+    publisher: 'DFFE',
+    isbn: 'ISSN-2024-005',
+    callNumber: '634.9 FOR',
+    dewey: '634.9',
+    subject: 'Forestry',
+    accessionNumber: 'DFFE-2025-003',
+    acquiredDate: '2025-03-20',
+    location: 'Periodicals / F-02',
+    barcode: 'DFFE1003',
+    status: 'available',
+    notes: 'Annual bulletin with field research summaries.'
+  },
+  {
+    id: 'bib-1004',
+    title: 'Climate Risk Assessment for Coastal Provinces',
+    type: 'Conference Paper',
+    category: 'Conference Paper',
+    author: 'Morris, T.',
+    publisher: 'CSIR',
+    isbn: '978-0-99888-112-9',
+    callNumber: '551.6 MOR',
+    dewey: '551.6',
+    subject: 'Climate adaptation',
+    accessionNumber: 'DFFE-2025-004',
+    acquiredDate: '2025-04-10',
+    location: 'Reference Desk / C-11',
+    barcode: 'DFFE1004',
+    status: 'available',
+    notes: 'Conference proceedings with sector proposals.'
+  },
+  {
+    id: 'bib-1005',
+    title: 'South Africa Biodiversity Portal',
+    type: 'Online Resource',
+    category: 'Online Resource',
+    author: 'SANBI',
+    publisher: 'SANBI',
+    isbn: 'URL-portal-001',
+    callNumber: '577.8 SAN',
+    dewey: '577.8',
+    subject: 'Biodiversity data',
+    accessionNumber: 'DFFE-2025-005',
+    acquiredDate: '2025-05-05',
+    location: 'Digital Collection / Online',
+    barcode: 'DFFE1005',
+    status: 'available',
+    notes: 'Digital access portal for species and habitat datasets.'
+  },
+  {
+    id: 'bib-1006',
+    title: 'Fisheries Management Framework for Small-Scale Operators',
+    type: 'Book',
+    category: 'Book',
+    author: 'Botha, L. & Dlamini, N.',
+    publisher: 'DFFE',
+    isbn: '978-1-44567-200-8',
+    callNumber: '639.3 BOT',
+    dewey: '639.3',
+    subject: 'Fisheries management',
+    accessionNumber: 'DFFE-2025-006',
+    acquiredDate: '2025-06-14',
+    location: 'Main Stacks / A-05',
+    barcode: 'DFFE1006',
+    status: 'available',
+    notes: 'Useful for fisheries policy review and compliance training.'
+  },
+  {
+    id: 'bib-1007',
+    title: 'National Air Quality Monitoring Report',
+    type: 'Journal Report',
+    category: 'Journal Report',
+    author: 'DFFE Air Quality Unit',
+    publisher: 'DFFE',
+    isbn: 'ISSN-2025-020',
+    callNumber: '363.739 NAT',
+    dewey: '363.739',
+    subject: 'Air quality',
+    accessionNumber: 'DFFE-2025-007',
+    acquiredDate: '2025-07-10',
+    location: 'Periodicals / Q-04',
+    barcode: 'DFFE1007',
+    status: 'available',
+    notes: 'Quarterly monitoring bulletin.'
+  },
+  {
+    id: 'bib-1008',
+    title: 'Biodiversity Offsets in Development Planning',
+    type: 'Conference Paper',
+    category: 'Conference Paper',
+    author: 'Van Wyk, P.',
+    publisher: 'UP Press',
+    isbn: '978-0-98877-334-7',
+    callNumber: '333.95 VAN',
+    dewey: '333.95',
+    subject: 'Biodiversity offsets',
+    accessionNumber: 'DFFE-2025-008',
+    acquiredDate: '2025-07-20',
+    location: 'Reference / B-12',
+    barcode: 'DFFE1008',
+    status: 'on_loan',
+    notes: 'Key conference paper for strategic environmental assessments.'
+  },
+  {
+    id: 'bib-1009',
+    title: 'Forests and Climate Resilience Database',
+    type: 'Online Resource',
+    category: 'Online Resource',
+    author: 'FAO & DFFE',
+    publisher: 'FAO',
+    isbn: 'URL-database-017',
+    callNumber: '634.9 FAO',
+    dewey: '634.9',
+    subject: 'Climate resilience',
+    accessionNumber: 'DFFE-2025-009',
+    acquiredDate: '2025-08-01',
+    location: 'Digital Collection / Online',
+    barcode: 'DFFE1009',
+    status: 'available',
+    notes: 'Online geospatial resource with forest vulnerability mapping.'
+  },
+  {
+    id: 'bib-1010',
+    title: 'Protected Areas and Community Stewardship',
+    type: 'Book',
+    category: 'Book',
+    author: 'Hlatshwayo, M.',
+    publisher: 'DFFE',
+    isbn: '978-1-22345-991-0',
+    callNumber: '333.78 HLA',
+    dewey: '333.78',
+    subject: 'Protected areas',
+    accessionNumber: 'DFFE-2025-010',
+    acquiredDate: '2025-08-12',
+    location: 'Main Stacks / C-02',
+    barcode: 'DFFE1010',
+    status: 'available',
+    notes: 'High-demand policy resource for community governance.'
+  },
+  {
+    id: 'bib-1011',
+    title: 'Invasive Species Risk and Response Planning',
+    type: 'Book',
+    category: 'Book',
+    author: 'Petersen, S.',
+    publisher: 'DFFE',
+    isbn: '978-1-33144-800-6',
+    callNumber: '632.9 PET',
+    dewey: '632.9',
+    subject: 'Invasive species',
+    accessionNumber: 'DFFE-2025-011',
+    acquiredDate: '2025-08-16',
+    location: 'Main Stacks / D-04',
+    barcode: 'DFFE1011',
+    status: 'available',
+    notes: 'Keenly used in biodiversity response planning.'
+  },
+  {
+    id: 'bib-1012',
+    title: 'Forest Carbon Accounting Manual',
+    type: 'Book',
+    category: 'Book',
+    author: 'Meyer, C. & Nyathi, Z.',
+    publisher: 'DFFE',
+    isbn: '978-1-44512-640-4',
+    callNumber: '634.9 MEY',
+    dewey: '634.9',
+    subject: 'Carbon accounting',
+    accessionNumber: 'DFFE-2025-012',
+    acquiredDate: '2025-08-19',
+    location: 'Main Stacks / D-07',
+    barcode: 'DFFE1012',
+    status: 'available',
+    notes: 'Operational manual used by forest units.'
+  },
+  {
+    id: 'bib-1013',
+    title: 'Freshwater Ecosystem Monitoring Handbook',
+    type: 'Book',
+    category: 'Book',
+    author: 'Adams, R.',
+    publisher: 'DFFE',
+    isbn: '978-1-99033-221-8',
+    callNumber: '577.6 ADA',
+    dewey: '577.6',
+    subject: 'Freshwater ecosystems',
+    accessionNumber: 'DFFE-2025-013',
+    acquiredDate: '2025-08-21',
+    location: 'Main Stacks / E-02',
+    barcode: 'DFFE1013',
+    status: 'available',
+    notes: 'Reference text for inland water planning teams.'
+  },
+  {
+    id: 'bib-1014',
+    title: 'Coastal Ecosystem Risk Atlas',
+    type: 'Online Resource',
+    category: 'Online Resource',
+    author: 'CSIR',
+    publisher: 'CSIR',
+    isbn: 'URL-map-004',
+    callNumber: '577.7 CSI',
+    dewey: '577.7',
+    subject: 'Coastal risk',
+    accessionNumber: 'DFFE-2025-014',
+    acquiredDate: '2025-08-22',
+    location: 'Digital Collection / GIS',
+    barcode: 'DFFE1014',
+    status: 'available',
+    notes: 'Geospatial atlas for coastal resilience planning.'
+  },
+  {
+    id: 'bib-1015',
+    title: 'Marine Spatial Planning Handbook',
+    type: 'Book',
+    category: 'Book',
+    author: 'Jansen, E. & Hlophe, L.',
+    publisher: 'DFFE',
+    isbn: '978-1-55990-112-2',
+    callNumber: '333.91 JAN',
+    dewey: '333.91',
+    subject: 'Marine spatial planning',
+    accessionNumber: 'DFFE-2025-015',
+    acquiredDate: '2025-08-23',
+    location: 'Main Stacks / E-08',
+    barcode: 'DFFE1015',
+    status: 'available',
+    notes: 'Planning resource for marine policy and zoning.'
+  },
+  {
+    id: 'bib-1016',
+    title: 'Environmental Impact Assessment Best Practice',
+    type: 'Book',
+    category: 'Book',
+    author: 'Mabena, K.',
+    publisher: 'DFFE',
+    isbn: '978-1-55440-121-1',
+    callNumber: '333.71 MAB',
+    dewey: '333.71',
+    subject: 'Environmental impact',
+    accessionNumber: 'DFFE-2025-016',
+    acquiredDate: '2025-08-24',
+    location: 'Main Stacks / F-03',
+    barcode: 'DFFE1016',
+    status: 'available',
+    notes: 'Key action framework for regulatory review.'
+  }
+];
+
+export const patronsSeed = [
+  {
+    id: 'patron-1',
+    name: 'A. Lee',
+    email: 'alex.lee@up.ac.za',
+    organisation: 'University of Pretoria',
+    category: 'Researcher',
+    status: 'active'
+  },
+  {
+    id: 'patron-2',
+    name: 'K. Molefe',
+    email: 'kgomotso.molefe@sanbi.org.za',
+    organisation: 'SANBI',
+    category: 'Researcher',
+    status: 'active'
+  },
+  {
+    id: 'patron-3',
+    name: 'S. Ndlovu',
+    email: 'sanelisiwe.ndlovu@arc.agric.za',
+    organisation: 'ARC',
+    category: 'Staff',
+    status: 'active'
+  },
+  {
+    id: 'patron-4',
+    name: 'L. van der Merwe',
+    email: 'l.vandermerwe@csir.co.za',
+    organisation: 'CSIR',
+    category: 'Researcher',
+    status: 'active'
+  },
+  {
+    id: 'patron-5',
+    name: 'R. Khumalo',
+    email: 'r.khumalo@dffe.gov.za',
+    organisation: 'DFFE',
+    category: 'Staff',
+    status: 'active'
+  }
+];
+
+export const loansSeed = [
+  {
+    id: 'loan-1',
+    itemId: 'bib-1002',
+    itemTitle: 'Ocean Governance and Marine Protection',
+    patronId: 'patron-1',
+    patronName: 'A. Lee',
+    issuedAt: new Date(Date.now() - 10 * 86400000).toISOString(),
+    dueDate: new Date(Date.now() - 2 * 86400000).toISOString(),
+    renewalCount: 0,
+    status: 'overdue'
+  },
+  {
+    id: 'loan-2',
+    itemId: 'bib-1001',
+    itemTitle: 'Wetland Ecosystem Management Strategy',
+    patronId: 'patron-1',
+    patronName: 'A. Lee',
+    issuedAt: new Date(Date.now() - 6 * 86400000).toISOString(),
+    dueDate: new Date(Date.now() + 3 * 86400000).toISOString(),
+    renewalCount: 1,
+    status: 'active'
+  },
+  {
+    id: 'loan-3',
+    itemId: 'bib-1008',
+    itemTitle: 'Biodiversity Offsets in Development Planning',
+    patronId: 'patron-2',
+    patronName: 'K. Molefe',
+    issuedAt: new Date(Date.now() - 8 * 86400000).toISOString(),
+    dueDate: new Date(Date.now() + 2 * 86400000).toISOString(),
+    renewalCount: 0,
+    status: 'active'
+  },
+  {
+    id: 'loan-4',
+    itemId: 'bib-1006',
+    itemTitle: 'Fisheries Management Framework for Small-Scale Operators',
+    patronId: 'patron-3',
+    patronName: 'S. Ndlovu',
+    issuedAt: new Date(Date.now() - 15 * 86400000).toISOString(),
+    dueDate: new Date(Date.now() - 7 * 86400000).toISOString(),
+    renewalCount: 1,
+    status: 'overdue'
+  },
+  {
+    id: 'loan-5',
+    itemId: 'bib-1010',
+    itemTitle: 'Protected Areas and Community Stewardship',
+    patronId: 'patron-2',
+    patronName: 'K. Molefe',
+    issuedAt: new Date(Date.now() - 3 * 86400000).toISOString(),
+    dueDate: new Date(Date.now() + 12 * 86400000).toISOString(),
+    renewalCount: 0,
+    status: 'active'
+  }
+];
+
+export const inventorySeed = [
+  { id: 'inv-1', itemId: 'bib-1001', title: 'Wetland Ecosystem Management Strategy', shelfCode: 'A-03', status: 'Present', variance: '0' },
+  { id: 'inv-2', itemId: 'bib-1002', title: 'Ocean Governance and Marine Protection', shelfCode: 'B-07', status: 'Missing', variance: '1' },
+  { id: 'inv-3', itemId: 'bib-1003', title: 'Forestry Research Bulletin 2024', shelfCode: 'F-02', status: 'Present', variance: '0' },
+  { id: 'inv-4', itemId: 'bib-1004', title: 'Climate Risk Assessment for Coastal Provinces', shelfCode: 'C-11', status: 'Misplaced', variance: '1' },
+  { id: 'inv-5', itemId: 'bib-1005', title: 'South Africa Biodiversity Portal', shelfCode: 'Online', status: 'Present', variance: '0' },
+  { id: 'inv-6', itemId: 'bib-1006', title: 'Fisheries Management Framework for Small-Scale Operators', shelfCode: 'A-05', status: 'Present', variance: '0' },
+  { id: 'inv-7', itemId: 'bib-1007', title: 'National Air Quality Monitoring Report', shelfCode: 'Q-04', status: 'Damaged', variance: '1' },
+  { id: 'inv-8', itemId: 'bib-1008', title: 'Biodiversity Offsets in Development Planning', shelfCode: 'B-12', status: 'Missing', variance: '1' },
+  { id: 'inv-9', itemId: 'bib-1010', title: 'Protected Areas and Community Stewardship', shelfCode: 'C-02', status: 'Present', variance: '0' }
+];
+
+export const illSeed = [
+  { id: 'ill-1', itemTitle: 'Forest Carbon Accounting Manual', requestType: 'Inter-library', sourceInstitution: 'CSIR', status: 'Approved', requestedBy: 'Naledi Nkosi' },
+  { id: 'ill-2', itemTitle: 'National Water Policy Digest', requestType: 'Intra-library', sourceInstitution: 'ARC', status: 'Pending', requestedBy: 'A. Lee' },
+  { id: 'ill-3', itemTitle: 'Coastal Ecosystem Risk Atlas', requestType: 'Inter-library', sourceInstitution: 'UP', status: 'In transit', requestedBy: 'K. Molefe' }
+];
+
+export const notificationsSeed = [
+  { id: 'notify-1', type: 'due_soon', recipient: 'A. Lee', message: 'Wetland Ecosystem Management Strategy is due in 3 days.' },
+  { id: 'notify-2', type: 'overdue', recipient: 'A. Lee', message: 'Ocean Governance and Marine Protection is overdue by 2 days.' },
+  { id: 'notify-3', type: 'due_today', recipient: 'K. Molefe', message: 'Biodiversity Offsets in Development Planning is due today.' },
+  { id: 'notify-4', type: 'overdue', recipient: 'S. Ndlovu', message: 'Fisheries Management Framework is overdue by 1 week.' }
+];
+
+export const auditLogSeed = [
+  { id: 'audit-1', actor: 'dffe_admin1', action: 'catalog_update', entity: 'bib-1001', timestamp: new Date().toISOString(), details: 'Updated call number metadata.' },
+  { id: 'audit-2', actor: 'library_staff1', action: 'loan_checkout', entity: 'loan-1', timestamp: new Date().toISOString(), details: 'Issued to A. Lee.' },
+  { id: 'audit-3', actor: 'dffe_admin2', action: 'inventory_audit', entity: 'bib-1007', timestamp: new Date().toISOString(), details: 'Marked item as damaged during stocktaking.' },
+  { id: 'audit-4', actor: 'dffe_admin1', action: 'ill_request', entity: 'ill-3', timestamp: new Date().toISOString(), details: 'Approved inter-library loan request from UP.' }
+];

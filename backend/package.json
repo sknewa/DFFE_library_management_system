@@ -1,0 +1,19 @@
+{
+  "name": "dffe-lms-backend",
+  "version": "1.0.0",
+  "description": "Department of Forestry, Fisheries & the Environment Library Management System API",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dffe-koha-lms-root": "file:..",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0"
+  }
+}

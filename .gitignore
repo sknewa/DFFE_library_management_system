@@ -1,0 +1,14 @@
+node_modules/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+
+# Build output
+dist/
+build/
+
+# Local deployment and tool state
+.vscode/
